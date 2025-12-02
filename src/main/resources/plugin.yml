@@ -1,0 +1,11 @@
+name: BedWars
+version: 1.0
+main: ru.bedwars.BedWarsPlugin
+author: BedWarsTeam
+description: BedWars plugin for Minecraft 1.5.2
+
+commands:
+  bw:
+    description: Main BedWars command
+    usage: /bw <join|leave|stats|setarena>
+    aliases: [bedwars]

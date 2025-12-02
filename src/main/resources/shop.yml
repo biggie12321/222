@@ -1,0 +1,335 @@
+# ========================================
+# Конфигурация магазина BedWars
+# ========================================
+#
+# Формат товара:
+#   slot: <номер ячейки в категории (0-44)>
+#   material: <ID материала или название>
+#   amount: <количество>
+#   data: <data value для цветов шерсти и т.д.>
+#   currency: <IRON_INGOT / GOLD_INGOT / DIAMOND>
+#   price: <цена>
+#   name: <название предмета>
+#   type: <normal / armor> (для брони используйте armor)
+
+# Категория: Блоки
+blocks:
+  wool:
+    slot: 0
+    material: WOOL
+    amount: 16
+    data: 0
+    currency: IRON_INGOT
+    price: 4
+    name: "§fШерсть"
+    type: normal
+
+  hardened_clay:
+    slot: 1
+    material: HARD_CLAY
+    amount: 16
+    data: 0
+    currency: IRON_INGOT
+    price: 12
+    name: "§eТвердая глина"
+    type: normal
+
+  wood:
+    slot: 2
+    material: WOOD
+    amount: 16
+    data: 0
+    currency: GOLD_INGOT
+    price: 4
+    name: "§6Древесина"
+    type: normal
+
+  end_stone:
+    slot: 3
+    material: ENDER_STONE
+    amount: 12
+    data: 0
+    currency: IRON_INGOT
+    price: 24
+    name: "§eЭндер-камень"
+    type: normal
+
+  ladder:
+    slot: 4
+    material: LADDER
+    amount: 16
+    data: 0
+    currency: IRON_INGOT
+    price: 4
+    name: "§7Лестница"
+    type: normal
+
+  obsidian:
+    slot: 5
+    material: OBSIDIAN
+    amount: 4
+    data: 0
+    currency: DIAMOND
+    price: 4
+    name: "§5Обсидиан"
+    type: normal
+
+# Категория: Оружие
+weapons:
+  stone_sword:
+    slot: 0
+    material: STONE_SWORD
+    amount: 1
+    data: 0
+    currency: IRON_INGOT
+    price: 10
+    name: "§7Каменный меч"
+    type: normal
+
+  iron_sword:
+    slot: 1
+    material: IRON_SWORD
+    amount: 1
+    data: 0
+    currency: GOLD_INGOT
+    price: 7
+    name: "§fЖелезный меч"
+    type: normal
+
+  diamond_sword:
+    slot: 2
+    material: DIAMOND_SWORD
+    amount: 1
+    data: 0
+    currency: DIAMOND
+    price: 4
+    name: "§bАлмазный меч"
+    type: normal
+
+  stick:
+    slot: 3
+    material: STICK
+    amount: 1
+    data: 0
+    currency: GOLD_INGOT
+    price: 5
+    name: "§eПалка отталкивания"
+    type: normal
+
+  bow:
+    slot: 4
+    material: BOW
+    amount: 1
+    data: 0
+    currency: GOLD_INGOT
+    price: 12
+    name: "§aЛук"
+    type: normal
+
+  arrow:
+    slot: 5
+    material: ARROW
+    amount: 8
+    data: 0
+    currency: GOLD_INGOT
+    price: 2
+    name: "§fСтрелы"
+    type: normal
+
+# Категория: Броня
+armor:
+  leather:
+    slot: 0
+    material: LEATHER_CHESTPLATE
+    amount: 1
+    data: 0
+    currency: IRON_INGOT
+    price: 16
+    name: "§7Кожаная броня"
+    type: armor
+
+  chainmail:
+    slot: 1
+    material: CHAINMAIL_CHESTPLATE
+    amount: 1
+    data: 0
+    currency: GOLD_INGOT
+    price: 24
+    name: "§fКольчужная броня"
+    type: armor
+
+  iron:
+    slot: 2
+    material: IRON_CHESTPLATE
+    amount: 1
+    data: 0
+    currency: GOLD_INGOT
+    price: 48
+    name: "§fЖелезная броня"
+    type: armor
+
+  diamond:
+    slot: 3
+    material: DIAMOND_CHESTPLATE
+    amount: 1
+    data: 0
+    currency: DIAMOND
+    price: 16
+    name: "§bАлмазная броня"
+    type: armor
+
+# Категория: Инструменты
+tools:
+  wood_pickaxe:
+    slot: 0
+    material: WOOD_PICKAXE
+    amount: 1
+    data: 0
+    currency: IRON_INGOT
+    price: 10
+    name: "§7Деревянная кирка"
+    type: normal
+
+  stone_pickaxe:
+    slot: 1
+    material: STONE_PICKAXE
+    amount: 1
+    data: 0
+    currency: IRON_INGOT
+    price: 20
+    name: "§7Каменная кирка"
+    type: normal
+
+  iron_pickaxe:
+    slot: 2
+    material: IRON_PICKAXE
+    amount: 1
+    data: 0
+    currency: GOLD_INGOT
+    price: 10
+    name: "§fЖелезная кирка"
+    type: normal
+
+  diamond_pickaxe:
+    slot: 3
+    material: DIAMOND_PICKAXE
+    amount: 1
+    data: 0
+    currency: GOLD_INGOT
+    price: 30
+    name: "§bАлмазная кирка"
+    type: normal
+
+  shears:
+    slot: 4
+    material: SHEARS
+    amount: 1
+    data: 0
+    currency: IRON_INGOT
+    price: 20
+    name: "§fНожницы"
+    type: normal
+
+  wood_axe:
+    slot: 5
+    material: WOOD_AXE
+    amount: 1
+    data: 0
+    currency: IRON_INGOT
+    price: 10
+    name: "§7Деревянный топор"
+    type: normal
+
+# Категория: Еда
+food:
+  apple:
+    slot: 0
+    material: APPLE
+    amount: 1
+    data: 0
+    currency: IRON_INGOT
+    price: 4
+    name: "§cЯблоко"
+    type: normal
+
+  bread:
+    slot: 1
+    material: BREAD
+    amount: 3
+    data: 0
+    currency: IRON_INGOT
+    price: 3
+    name: "§6Хлеб"
+    type: normal
+
+  golden_apple:
+    slot: 2
+    material: GOLDEN_APPLE
+    amount: 1
+    data: 0
+    currency: GOLD_INGOT
+    price: 3
+    name: "§6Золотое яблоко"
+    type: normal
+
+  tnt:
+    slot: 3
+    material: TNT
+    amount: 1
+    data: 0
+    currency: GOLD_INGOT
+    price: 4
+    name: "§cTNT"
+    type: normal
+
+  flint_and_steel:
+    slot: 4
+    material: FLINT_AND_STEEL
+    amount: 1
+    data: 0
+    currency: IRON_INGOT
+    price: 30
+    name: "§7Огниво"
+    type: normal
+
+# Категория: Специальное
+special:
+  ender_pearl:
+    slot: 0
+    material: ENDER_PEARL
+    amount: 1
+    data: 0
+    currency: DIAMOND
+    price: 4
+    name: "§5Эндер-жемчуг"
+    type: normal
+
+  fishing_rod:
+    slot: 1
+    material: FISHING_ROD
+    amount: 1
+    data: 0
+    currency: GOLD_INGOT
+    price: 20
+    name: "§9Удочка"
+    type: normal
+
+  snowball:
+    slot: 2
+    material: SNOW_BALL
+    amount: 16
+    data: 0
+    currency: IRON_INGOT
+    price: 10
+    name: "§fСнежок"
+    type: normal
+
+  web:
+    slot: 3
+    material: WEB
+    amount: 1
+    data: 0
+    currency: GOLD_INGOT
+    price: 20
+    name: "§fПаутина"
+    type: normal

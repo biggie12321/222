@@ -1,0 +1,69 @@
+# Конфигурация BedWars плагина
+
+messages:
+  prefix: '§6[BedWars] §r'
+  joined_arena: '§aВы присоединились к арене §e%arena%§a!'
+  left_arena: '§cВы покинули арену!'
+  arena_not_found: '§cАрена не найдена!'
+  already_in_game: '§cВы уже в игре!'
+  arena_full: '§cАрена заполнена!'
+  game_starting: '§eИгра начинается через §c%seconds% §eсекунд...'
+  game_started: '§aИгра началась! Защищайте свою кровать!'
+  bed_destroyed: '§cКровать команды §e%team% §cуничтожена!'
+  player_eliminated: '§e%player% §cвыбыл из игры!'
+  team_eliminated: '§cКоманда §e%team% §cполностью уничтожена!'
+  victory: '§6§lПобеда! Команда §e%team% §6§lпобедила!'
+  respawn: '§aВы возродились на базе!'
+  cannot_break_bed: '§cВы не можете сломать свою кровать!'
+  not_in_game: '§cВы не в игре!'
+  setup_mode_enabled: '§aРежим настройки арены §e%arena% §aвключен!'
+  setup_mode_disabled: '§cРежим настройки выключен!'
+
+# Настройки арен
+arenas:
+  arena1:
+    world: 'world'
+    min_players: 2
+    max_players: 8
+    waiting_time: 60
+    game_time: 1200
+    teams:
+      RED:
+        spawn: '0:70:0'
+        bed: '5:70:5'
+        color: 14
+      BLUE:
+        spawn: '100:70:100'
+        bed: '105:70:105'
+        color: 11
+    generators:
+      iron:
+        - '50:70:50'
+      gold:
+        - '50:70:50'
+      diamond:
+        - '50:80:50'
+
+# Настройки генераторов (в тиках, 20 тиков = 1 секунда)
+generators:
+  iron_delay: 40
+  gold_delay: 200
+  diamond_delay: 600
+
+# Магазин
+shop:
+  wool:
+    material: 35
+    cost_iron: 4
+  stone_sword:
+    material: 272
+    cost_iron: 10
+  bow:
+    material: 261
+    cost_gold: 5
+  arrow:
+    material: 262
+    cost_gold: 2
+  diamond_sword:
+    material: 276
+    cost_diamond: 3
